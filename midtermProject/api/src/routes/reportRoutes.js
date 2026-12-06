@@ -10,5 +10,5 @@ const repository = new ReportRepository(pool);
 const service = new ReportService(repository);
 const controller = new ReportController(service);
 
-// ✅ CSV export (no auth)
+// CSV export (no auth)
 reportRoutes.get("/monthly/export/csv", controller.exportMonthlyCSV);
