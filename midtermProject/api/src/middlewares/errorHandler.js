@@ -34,7 +34,7 @@ export function errorHandler(err, req, res, next) {
     // Default error response (debugging version)
     res.status(500).json({
         message: 'Internal server error',
-        error: err.message, // ✅ always include real error message for now
+        error: err.message,
     });
 
 }
